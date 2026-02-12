@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Dashboard</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Custom CSS for animations and styling -->
+    <style>
+        .bg-image {
+            background-image: url("/static/images/background1.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            position: relative;
+            opacity: 80%;
+        }
+        .navbar {
+            animation: fadeInDown 1s ease-in-out;
+            background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent background */
+        }
+        .card {
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        .event-manager {
+            color: #ef0f44; /* Change color to your desired color */
+            transition: color 0.3s;
+        }
+        .event-manager:hover {
+            color: #4000ff; /* Change color on hover to your desired color */
+        }
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .btn-signup i, .btn-signin i {
+            margin-left: 8px;
+            transition: transform 0.3s;
+        }
+        .btn-signup:hover i, .btn-signin:hover i {
+            transform: scale(1.2);
+        }
+        .welcome-section {
+            animation: fadeInUp 1s ease-in-out;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .event-manager-text {
+            animation: colorChange 5s infinite;
+        }
+        @keyframes colorChange {
+            0% { color: #ef0f44; }
+            25% { color: #4000ff; }
+            50% { color: #00bfff; }
+            75% { color: #8b008b; }
+            100% { color: #ef0f44; }
+        }
+        .footer {
+            background-color: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-light">
+    <a class="navbar-brand" href="#">EventManagement</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav">
+            <li class="nav-item active">
+                <a class="nav-link" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#services-section">Services</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="{% url 'about' %}">About</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="{% url 'contact' %}">Contact</a>
+            </li>
+        </ul>
+    </div>
+    <a href="{% url 'signup' %}" class="btn btn-primary ml-auto btn-signup">Sign Up <i class="fas fa-user-plus"></i></a>
+    <a href="{% url 'signin' %}" class="btn btn-secondary ml-2 btn-signin">Sign In <i class="fas fa-sign-in-alt"></i></a>
+</nav>
+
+
+<div class="bg-image text-white d-flex align-items-center justify-content-center">
+    <div class="container text-center welcome-section">
+        
+    </div>
+</div>
+
+<!-- Second Section: Services -->
+<div id="services-section" class="container my-5">
+    <h2 class="text-center">Our Services</h2>
+    <div class="row mt-4">
+        <!-- Card 1 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="/static/images/birtday.png" class="card-img-top" alt="Birthday">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Birthday</h5>
+                    <p class="card-text">Celebrate your special day with us.</p>
+                    <a href="{% url 'birthday_detail' %}" class="btn btn-primary">View Details</a>
+                </div>
+            </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="/static/images/wedding.png" class="card-img-top" alt="Wedding">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Wedding</h5>
+                    <p class="card-text">Plan the perfect wedding.</p>
+                    <a href="{% url 'wedding_detail' %}" class="btn btn-primary">View Details</a>
+                </div>
+            </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="/static/images/baby.jpg" class="card-img-top" alt="Naming Ceremony">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Naming Ceremony</h5>
+                    <p class="card-text">A special event for your newborn.</p>
+                    <a href="{% url 'naming' %}" class="btn btn-primary">View Details</a>
+                </div>
+            </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="/static/images/confe.png" class="card-img-top" alt="Conference">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Conference</h5>
+                    <p class="card-text">Host a successful conference.</p>
+                    <a href="{% url 'conference' %}" class="btn btn-primary">View Details</a>
+                </div>
+            </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="/static/images/party.png" class="card-img-top" alt="Event 5">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Parties</h5>
+                    <p class="card-text">Details about Event 5.</p>
+                    <a href="{% url 'party' %}" class="btn btn-primary">View Details</a>
+                </div>
+            </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="/static/images/bachlor.png" class="card-img-top" alt="Event 6">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Bachlor Party For Girls</h5>
+                    <p class="card-text">Details about Event 6.</p>
+                    <a href="{% url 'bachpart' %}" class="btn btn-primary">View Details</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+</script>
+<!-- Bootstrap JS and dependencies -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

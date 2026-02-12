@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Naming Ceremony Event Details</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-image: url('/static/images/event1.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .event-details {
+            margin-top: 50px;
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .event-image {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto 20px;
+        }
+        .book-button {
+            display: block;
+            width: fit-content;
+            margin: 20px auto;
+            padding: 10px 20px;
+            font-size: 18px;
+        }
+        .user-feedback {
+            margin-top: 50px;
+            padding: 20px;
+            border-radius: 50%;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="{% url 'home' %}">EventManagement</a>
+    </nav>
+    <div class="container event-details text-center">
+        <h1 class="my-4">Naming Ceremony Event</h1>
+        <img src="/static/images/wedding.png" class="event-image" alt="Naming Ceremony Event">
+        <p>Celebrate the arrival of your little one with a memorable naming ceremony event. We offer a variety of services to make this occasion special, including beautiful venues, personalized decorations, delicious catering, and more.</p>
+        <div class="row">
+            <div class="col-md-4">
+                <img src="/static/images/weddingcake.png" class="img-fluid mb-3" alt="Naming Ceremony Cake">
+                <p>Savor a custom-designed naming ceremony cake that adds sweetness to the celebration.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="/static/images/weddingcele.png" class="img-fluid mb-3" alt="Naming Ceremony Celebration">
+                <p>Celebrate with music, laughter, and heartwarming moments that will be cherished by all.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="/static/images/weddingdeco.png" class="img-fluid mb-3" alt="Naming Ceremony Decorations">
+                <p>Experience enchanting decorations that create a warm and inviting atmosphere for your naming ceremony.</p>
+            </div>
+        </div>
+        <a href="{% url 'book_event' 'naming-ceremony' %}" class="btn btn-primary book-button">Book This</a>
+    </div>
+    <div class="container user-feedback">
+        <h3 class="my-4">What Our Customers Say</h3>
+        <div class="row">
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"Our naming ceremony was made extra special by your team's attention to detail and creativity. It was a day filled with love and joy!"</p>
+                    <footer class="blockquote-footer">Sophie and David</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"Thank you for creating such a beautiful atmosphere for our baby's naming ceremony. Everything exceeded our expectations."</p>
+                    <footer class="blockquote-footer">Emma and Jack</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"The naming ceremony was perfect in every way. We couldn't have asked for a better experience. Highly recommend!"</p>
+                    <footer class="blockquote-footer">Alice and Michael</footer>
+                </blockquote>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

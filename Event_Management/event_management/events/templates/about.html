@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+        }
+        .cover-section {
+            background: url('/static/images/event1.jpg') no-repeat center center;
+            background-size: cover;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+        }
+        .cover-section h1 {
+            font-size: 4rem;
+            animation: fadeIn 2s ease-in-out;
+        }
+        .about-section {
+            padding: 40px 20px;
+            background-color: #f8f9fa;
+            animation: slideIn 2s ease-in-out;
+        }
+        .about-section p {
+            font-size: 1.2rem;
+            color: #333;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes slideIn {
+            from { transform: translateX(-100%); }
+            to { transform: translateX(0); }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="{% url 'home' %}">EventManagement</a>
+    </nav>
+    <div class="cover-section">
+        <h1>Welcome to EventManagement</h1>
+    </div> <br><br>
+    <div class="container about-section">
+        <h2>About Us</h2>
+        <p>
+            EventManagement Ltd. is a leading event planning and management company with over a decade of experience in the industry. We specialize in creating unforgettable events tailored to our clients' unique needs and visions. Our team of professionals is dedicated to delivering exceptional service, from concept to execution.
+        </p>
+        <p>
+            Our portfolio includes a diverse range of events, from corporate conferences and product launches to weddings and private parties. We pride ourselves on our attention to detail, creativity, and commitment to excellence. At EventManagement, we believe that every event is an opportunity to create lasting memories and build meaningful connections.
+        </p>
+    </div>
+</body>
+</html>

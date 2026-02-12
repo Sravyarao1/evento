@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Party Event Details</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-image: url('/static/images/event1.jpg'); /* Replace 'background-image-url.jpg' with the URL or path to your background image */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .event-details {
+            margin-top: 50px;
+            background-color: rgba(255, 255, 255, 0.8); /* Add an overlay to make the content more readable */
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .event-image {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto 20px;
+        }
+        .book-button {
+            display: block;
+            width: fit-content;
+            margin: 20px auto;
+            padding: 10px 20px;
+            font-size: 18px;
+        }
+        .user-feedback {
+            margin-top: 50px;
+            padding: 20px;
+            border-radius: 50%;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="{% url 'home' %}">EventManagement</a>
+    </nav>
+    <div class="container event-details text-center">
+        <h1 class="my-4">Party Event</h1>
+        <img src="/static/images/party.png" class="event-image" alt="Party Event">
+        <p>Host a memorable party with our exceptional event services. We offer vibrant venues, creative themes, delicious catering, and entertainment options to ensure your party is a hit with all your guests.</p>
+        <div class="row">
+            <div class="col-md-4">
+                <img src="/static/images/party2.png" class="img-fluid mb-3" alt="Party Music">
+                <p>Dance the night away with our professional DJs and live music performances.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="/static/images/party3.png" class="img-fluid mb-3" alt="Party Decorations">
+                <p>Create a festive atmosphere with our colorful decorations and thematic designs.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="/static/images/party_food.png" class="img-fluid mb-3" alt="Party Food">
+                <p>Indulge in a delicious spread of gourmet food and refreshing beverages.</p>
+            </div>
+        </div>
+        <a href="{% url 'book_event' 'party' %}" class="btn btn-primary book-button">Book This</a>
+    </div>
+    <div class="container user-feedback">
+        <h3 class="my-4">What Our Customers Say</h3>
+        <div class="row">
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"Our party was a blast! The venue was fantastic, the music was on point, and the overall atmosphere was incredible. Thank you for making our event so special!"</p>
+                    <footer class="blockquote-footer">Alex and Sarah</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"The decorations were absolutely stunning, and the food was delicious. Our guests had a great time, and we couldn't be happier with how everything turned out."</p>
+                    <footer class="blockquote-footer">Michael and Jessica</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"We had such a fantastic time at our party! Everything was organized perfectly, and the entertainment kept everyone engaged throughout the night. Highly recommend!"</p>
+                    <footer class="blockquote-footer">David and Emily</footer>
+                </blockquote>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

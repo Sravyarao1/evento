@@ -1,0 +1,11 @@
+<!-- templates/events/make_payment.html -->
+<h1>Make Payment for {{ booking.event.name }}</h1>
+<form method="post">
+    {% csrf_token %}
+    <label for="payment_method">Payment Method:</label>
+    <select id="payment_method" name="payment_method">
+        <option value="goodpay">Good Pay</option>
+        <option value="phonepay">Phone Pay</option>
+    </select>
+    <button type="submit">Pay</button>
+</form>

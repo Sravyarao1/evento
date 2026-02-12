@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wedding Event Details</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-image: url('/static/images/event1.jpg'); /* Replace 'background-image-url.jpg' with the URL or path to your background image */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .event-details {
+            margin-top: 50px;
+            background-color: rgba(255, 255, 255, 0.8); /* Add an overlay to make the content more readable */
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .event-image {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto 20px;
+        }
+        .book-button {
+            display: block;
+            width: fit-content;
+            margin: 20px auto;
+            padding: 10px 20px;
+            font-size: 18px;
+        }
+        .user-feedback {
+            margin-top: 50px;
+            padding: 20px;
+            border-radius: 50%;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="{% url 'home' %}">EventManagement</a>
+    </nav>
+    <div class="container event-details text-center">
+        <h1 class="my-4">Wedding Event</h1>
+        <img src="/static/images/wedding.png" class="event-image" alt="Wedding Event">
+        <p>Make your special day unforgettable with our exceptional wedding event services. We offer beautiful venues, exquisite decorations, gourmet catering, and top-notch entertainment to ensure your wedding is perfect.</p>
+        <div class="row">
+            <div class="col-md-4">
+                <img src="/static/images/weddingcake.png" class="img-fluid mb-3" alt="Wedding Cake">
+                <p>Savor a custom-designed wedding cake that tastes as good as it looks.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="/static/images/weddingcele.png" class="img-fluid mb-3" alt="Wedding Celebration">
+                <p>Celebrate with music, dancing, and joyful moments that will be cherished forever.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="/static/images/weddingdeco.png" class="img-fluid mb-3" alt="Wedding Decorations">
+                <p>Experience stunning wedding decorations that create a romantic and elegant atmosphere.</p>
+            </div>
+        </div>
+        <a href="{% url 'book_event' 'wedding' %}" class="btn btn-primary book-button">Book This</a>
+    </div>
+    <div class="container user-feedback">
+        <h3 class="my-4">What Our Customers Say</h3>
+        <div class="row">
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"Our wedding was a dream come true thanks to your exceptional planning and execution. Every detail was perfect!"</p>
+                    <footer class="blockquote-footer">Emily and James</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"The decorations were stunning, and the food was delicious. Our guests couldn't stop raving about how beautiful everything was."</p>
+                    <footer class="blockquote-footer">Sophia and Michael</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"Your team made our special day truly unforgettable. We are so grateful for your attention to detail and excellent service."</p>
+                    <footer class="blockquote-footer">Olivia and Daniel</footer>
+                </blockquote>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bachelorette Party Details</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-image: url('/static/images/event1.jpg'); /* Replace 'background-image-url.jpg' with the URL or path to your background image */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .event-details {
+            margin-top: 50px;
+            background-color: rgba(255, 255, 255, 0.8); /* Add an overlay to make the content more readable */
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .event-image {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto 20px;
+        }
+        .book-button {
+            display: block;
+            width: fit-content;
+            margin: 20px auto;
+            padding: 10px 20px;
+            font-size: 18px;
+        }
+        .user-feedback {
+            margin-top: 50px;
+            padding: 20px;
+            border-radius: 50%;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="{% url 'home' %}">EventManagement</a>
+    </nav>
+    <div class="container event-details text-center">
+        <h1 class="my-4">Bachelorette Party</h1>
+        <img src="/static/images/bachelorette.png" class="event-image" alt="Bachelorette Party">
+        <p>Celebrate the bride-to-be with a memorable bachelorette party tailored for girls. We offer exciting venues, fun activities, themed decorations, and everything you need for a fabulous night out with your girlfriends.</p>
+        <div class="row">
+            <div class="col-md-4">
+                <img src="/static/images/bachelorette_drinks.png" class="img-fluid mb-3" alt="Bachelorette Drinks">
+                <p>Sip on delicious cocktails and enjoy a night of laughter and celebration with your besties.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="/static/images/bachelorette_games.png" class="img-fluid mb-3" alt="Bachelorette Games">
+                <p>Play fun games and engage in exciting activities to create lasting memories with your girlfriends.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="/static/images/bachelorette_dance.png" class="img-fluid mb-3" alt="Bachelorette Dance">
+                <p>Dance the night away with your squad and celebrate the bride's upcoming wedding in style.</p>
+            </div>
+        </div>
+        <a href="{% url 'book_event' 'bachelorette' %}" class="btn btn-primary book-button">Book This</a>
+    </div>
+    <div class="container user-feedback">
+        <h3 class="my-4">What Our Customers Say</h3>
+        <div class="row">
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"Our bachelorette party was a blast! Everything from the venue to the activities exceeded our expectations. It was the perfect send-off for our bride-to-be!"</p>
+                    <footer class="blockquote-footer">Rachel and the Bridesmaids</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"Thank you for organizing such a fun and memorable bachelorette party! The games were hilarious, the drinks were flowing, and we had an amazing time bonding with the bride-to-be."</p>
+                    <footer class="blockquote-footer">Emily and the Girls</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"We couldn't have asked for a better bachelorette party experience! From start to finish, everything was seamless, and the bride had the time of her life. Highly recommend!"</p>
+                    <footer class="blockquote-footer">Jessica and the Crew</footer>
+                </blockquote>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

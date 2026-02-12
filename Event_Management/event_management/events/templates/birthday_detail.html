@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Birthday Event Details</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+    <style>
+        .event-details {
+            margin-top: 50px;
+        }
+        .event-image {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto 20px;
+        }
+        .book-button {
+            display: block;
+            width: fit-content;
+            margin: 20px auto;
+            padding: 10px 20px;
+            font-size: 18px;
+        }
+        .user-feedback {
+            margin-top: 50px;
+            padding: 20px;
+            border-radius: 50%;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="{% url 'home' %}">EventManagement</a>
+    </nav>
+    <div class="container event-details text-center">
+        <h1 class="my-4">Birthday Event</h1>
+        <img src="/static/images/birtday.png" class="event-image" alt="Birthday Event">
+        <p>Celebrate your special day with our top-notch birthday event services. We ensure a memorable experience for you and your guests with amazing decorations, delicious food, and great entertainment.</p>
+        <div class="row">
+            <div class="col-md-4">
+                <img src="/static/images/birthday cake.jpg" class="img-fluid mb-3" alt="Birthday Cake">
+                <p>Indulge in delicious birthday cakes tailored to your preferences.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="/static/images/birthday party.jpg" class="img-fluid mb-3" alt="Birthday Party">
+                <p>Enjoy a lively birthday party with music, games, and fun activities.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="/static/images/barthday decorations.jpg" class="img-fluid mb-3" alt="Birthday Decorations">
+                <p>Let us decorate the venue with stunning birthday decorations.</p>
+            </div>
+        </div>
+        <a href="{% url 'book_event' 'birthday' %}" class="btn btn-primary book-button">Book This</a>
+    </div>
+    <div class="container user-feedback">
+        <h3 class="my-4">What Our Customers Say</h3>
+        <div class="row">
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"The birthday event you organized was absolutely amazing! My friends and family had a wonderful time."</p>
+                    <footer class="blockquote-footer">John Doe</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"The decorations were beautiful, and the food was delicious. I couldn't have asked for a better birthday celebration."</p>
+                    <footer class="blockquote-footer">Jane Smith</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-4">
+                <blockquote class="blockquote">
+                    <p>"Your team went above and beyond to make my birthday truly special. I'm so grateful for your exceptional service."</p>
+                    <footer class="blockquote-footer">Michael Johnson</footer>
+                </blockquote>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
